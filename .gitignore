@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Claude Code / AI agent config (local only)
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+docs/BRIEF.md
+docs/FRONTEND-UI-IMPROVEMENT.md
+
