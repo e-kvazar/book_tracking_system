@@ -67,9 +67,6 @@ A "SELECT, then INSERT" check has a race condition: two requests arriving at the
 time can both see "not found" and both insert. The database checks and inserts as one
 operation, so this can't happen — and it's a single query instead of two.
 
-### Data model and user accounts
-One `books` table. With accounts: `users` table, `user_id` on books, per-user duplicate
-rule, all queries scoped to the current user; later maybe catalog + shelf entries. TODO.
 
 ### Frontend approach
 I chose React with TypeScript and Vite because I know it well, so I could spend the time
