@@ -12,7 +12,7 @@ Ports 8000 and 5173 must be free.
 
 ```sh
 cp .env.example .env
-docker compose up          # postgres -> migrate (alembic upgrade head) -> backend -> frontend
+docker compose up -d          # postgres -> migrate (alembic upgrade head) -> backend -> frontend
 ```
 
 - App: http://localhost:5173
